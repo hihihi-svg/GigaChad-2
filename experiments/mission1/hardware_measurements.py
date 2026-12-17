@@ -16,7 +16,6 @@ import team_audio
 PORT = "COM9"
 BAUD = 921600
 TEAM = 11
-NUM_CLIPS = 1
 
 PACKET_SIZES = [1024, 320, 64, 8]
 TRIALS = 1
@@ -129,7 +128,7 @@ def save_results(results):
     report_dir = ROOT / "results" / "reports"
     report_dir.mkdir(parents=True, exist_ok=True)
 
-    output = report_dir / "mission1_missing_16k_i16_uart115200.csv"
+    output = report_dir / "mission1_uart921600_realtime_formats.csv"
 
     fieldnames = list(results[0].keys())
 
